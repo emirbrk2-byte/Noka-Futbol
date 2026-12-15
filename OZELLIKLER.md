@@ -130,7 +130,7 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 - Görüntüdeki oyuncuları bilgisayarındaki yapay zekâ modeliyle bulur, numaralandırır ve kamera
   hareketine rağmen takip eder; forma renginden takımı ayırır.
 - Daireler, etiketler ve bağlantılar takip edilen oyuncuya bağlanır.
-- Ekran kartı (DirectML) ya da işlemciyle çalışır; en hızlı yolu ilk seferde ölçüp hatırlar.
+- Windows'ta ekran kartıyla (DirectML) ya da işlemciyle çalışır; en hızlı yolu ilk seferde ölçüp hatırlar.
 - Algılama görüntü kalitesine, oyuncu örtüşmesine ve kamera açısına göre yanılabilir; bulunamayan
   oyuncuya çizim tahminle yerleştirilmez.
 

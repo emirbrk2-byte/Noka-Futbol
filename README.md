@@ -3,7 +3,8 @@
 ![Noka Futbol Çizim](assets/tanitim/banner.jpg)
 
 **Futbol taktiklerini maç görüntüsünün üstüne çiz, 2D tahtada kur, antrenmanı planla, maçı oku.**
-Windows için, tamamen Türkçe, ücretsiz olacak bir masaüstü programı. Her şey senin
+Tamamen Türkçe, ücretsiz olacak bir masaüstü programı. İlk sürüm Windows için; macOS ve
+Linux sürümleri de hazırlanıyor. Her şey senin
 bilgisayarında çalışır; videoların ve notların hiçbir yere gönderilmez.
 
 > Bu depo programın **tanıtım sayfasıdır**. Program kapalı kaynaklıdır; burada kaynak kod
@@ -96,7 +97,7 @@ kullanılmamıştır.</sub>
 
 ## İndirme
 
-Kurulum dosyası (Windows, 64 bit) hazırlanıyor. Programın içinde kullanılan açık kaynak
+İlk kurulum dosyası (Windows, 64 bit) hazırlanıyor; ardından macOS ve Linux sürümleri gelecek. Programın içinde kullanılan açık kaynak
 kütüphanelerin (ör. FFmpeg, Qt) lisans belgeleri tamamlandıktan sonra burada **ücretsiz**
 yayımlanacak. Haberdar olmak için depoyu yıldızlayabilir ya da "Watch → Releases"
 seçebilirsin.
