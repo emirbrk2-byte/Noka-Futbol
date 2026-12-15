@@ -34,6 +34,34 @@ Her bölümün bütün özellikleri, araç araç: **[ÖZELLİKLER.md](OZELLIKLER
 
 ---
 
+## Ekran görüntüleri
+
+**Taktik Çizim** — sahaya oturan bağlantılı halkalar (savunma dörtlüsü), half-space şeridi,
+kavisli pas ve topsuz koşu oku; solda araçlar, sağda ayarlar, altta her aracın kendi satırı.
+
+![Taktik Çizim ekranı](assets/screens/taktik-cizim.png)
+
+<table>
+<tr>
+<td width="50%"><b>Başlangıç ekranı</b><br><img src="assets/screens/ana-sayfa.png" alt="Başlangıç ekranı"></td>
+<td width="50%"><b>2D Taktik Tahtası</b> — pas ve koşu okları<br><img src="assets/screens/taktik-tahtasi.png" alt="2D Taktik Tahtası"></td>
+</tr>
+<tr>
+<td><b>Antrenman — seans kurgusu</b><br><img src="assets/screens/antrenman-seans.png" alt="Antrenman seans kurgusu"></td>
+<td><b>Antrenman — haftalık döngü</b> (MD etiketleri, günlük yük)<br><img src="assets/screens/antrenman-hafta.png" alt="Haftalık antrenman döngüsü"></td>
+</tr>
+<tr>
+<td><b>Oyuncu Kütüphanesi — scout tahtası</b><br><img src="assets/screens/oyuncu-scout-tahtasi.png" alt="Scout tahtası"></td>
+<td><b>Faydalı Makaleler — okuyucu</b><br><img src="assets/screens/makale-okuyucu.png" alt="Makale okuyucu"></td>
+</tr>
+</table>
+
+<sub>Görüntüler programın kendisinden alınmıştır. İçlerindeki saha bilgisayarda üretilmiş bir
+deneme görüntüsüdür; oyuncu adları, kulüpler ve puanlar uydurmadır. Gerçek maç görüntüsü
+kullanılmamıştır.</sub>
+
+---
+
 ## Öne çıkanlar
 
 - **Sahaya yapışan çizimler.** Sahayı bir kez eşleştirdiğinde (kalibrasyon) çizimler metre

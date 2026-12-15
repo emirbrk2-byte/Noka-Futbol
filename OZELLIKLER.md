@@ -3,6 +3,8 @@
 Bu sayfa programın bütün bölümlerini ve araçlarını tek tek anlatır.
 Ana sayfaya dön: [README](README.md)
 
+<sub>Ekran görüntülerindeki saha bilgisayarda üretilmiş bir deneme görüntüsüdür; oyuncu adları, kulüpler ve puanlar uydurmadır.</sub>
+
 **İçindekiler**
 
 1. [Başlangıç ekranı ve ortak özellikler](#1-başlangıç-ekranı-ve-ortak-özellikler)
@@ -17,6 +19,8 @@ Ana sayfaya dön: [README](README.md)
 ---
 
 ## 1. Başlangıç ekranı ve ortak özellikler
+
+![Başlangıç ekranı](assets/screens/ana-sayfa.png)
 
 - **Altı bölüm kartı:** Taktik Çizim, 2D Taktik Tahtası, Antrenman Planlayıcı, Taktik Analiz,
   Oyuncu Kütüphanesi, Faydalı Makaleler. Bölümler birbirinden bağımsız çalışır ve her biri
@@ -36,6 +40,8 @@ Ana sayfaya dön: [README](README.md)
 ---
 
 ## 2. Taktik Çizim — video ve fotoğraf üstüne çizim
+
+![Taktik Çizim](assets/screens/taktik-cizim.png)
 
 ### Medya
 
@@ -162,6 +168,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 
 ## 3. 2D Taktik Tahtası
 
+![2D Taktik Tahtası](assets/screens/taktik-tahtasi.png)
+
 - **Saha:** tam saha, kendi/rakip yarı saha, ceza sahası bölgesi görünümleri.
 - **Oyuncular ve top**, takım başına diziliş ve kadro; **malzemeler:** huni, disk, direk,
   merdiven, engel, kale, mini kale (döndürülebilir).
@@ -179,6 +187,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 ---
 
 ## 4. Antrenman Planlayıcı
+
+![Antrenman seans kurgusu](assets/screens/antrenman-seans.png)
 
 - **Egzersiz düzenleyici:** egzersizi 2D tahtadaki araçlarla çiz, süre, set, dinlenme, yoğunluk
   ve notları gir. Hazır, özgün başlangıç egzersizleri ve kısa öğretim örnekleri.
@@ -221,6 +231,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 
 ## 6. Oyuncu Kütüphanesi
 
+![Oyuncu Kütüphanesi gözlem defteri](assets/screens/oyuncu-gozlem-defteri.png)
+
 - **Oyuncu kartı:** ad, doğum tarihi, boy/kilo, ayak, uyruk, kulüp, sözleşme; sahada ana mevki
   ve oynayabildiği mevkiler (uygunluk derecesiyle), fotoğraf.
 - **İzlemeler:** her izleme ayrı kayıt: tarih, sezon (2025/26 gibi), maç, mevki, dakika, izleyen;
@@ -238,6 +250,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 ---
 
 ## 7. Faydalı Makaleler
+
+![Makale okuyucu](assets/screens/makale-okuyucu.png)
 
 - **Hazır makaleler:** açık lisanslı (CC BY) bilimsel makalelerin kaynaklı Türkçe çevirileri;
   her biri "Uzman" ve "Sade" anlatımla. Şu an yedi makale:
