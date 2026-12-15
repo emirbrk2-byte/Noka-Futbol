@@ -1,5 +1,7 @@
 # Noka Futbol Çizim
 
+![Noka Futbol Çizim](assets/tanitim/banner.jpg)
+
 **Futbol taktiklerini maç görüntüsünün üstüne çiz, 2D tahtada kur, antrenmanı planla, maçı oku.**
 Windows için, tamamen Türkçe, ücretsiz olacak bir masaüstü programı. Her şey senin
 bilgisayarında çalışır; videoların ve notların hiçbir yere gönderilmez.
@@ -30,7 +32,11 @@ eklenecek.
 | 🧑‍💼 **Oyuncu Kütüphanesi** | İzlediğin oyuncuları 1–10 puanla, notla, sezon sezon takip et; oyuncu raporunu PDF al. |
 | 📚 **Faydalı Makaleler** | Açık lisanslı bilimsel makalelerin Türkçe çevirilerini sakin bir ekranda oku; vurgula, not al. |
 
+![Programın bölümleri](assets/tanitim/bolumler.jpg)
+
 Her bölümün bütün özellikleri, araç araç: **[ÖZELLİKLER.md](OZELLIKLER.md)**
+
+<sub>Tanıtım görsellerinin düzeni yapay zekâyla hazırlandı; içlerindeki ekranlar programın gerçek ekran görüntüleridir. Oyuncu adları, kulüpler ve puanlar uydurmadır.</sub>
 
 ---
 

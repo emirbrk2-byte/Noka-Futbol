@@ -3,7 +3,7 @@
 Bu sayfa programın bütün bölümlerini ve araçlarını tek tek anlatır.
 Ana sayfaya dön: [README](README.md)
 
-<sub>Ekran görüntülerindeki saha bilgisayarda üretilmiş bir deneme görüntüsüdür; oyuncu adları, kulüpler ve puanlar uydurmadır.</sub>
+<sub>Ekran görüntülerindeki saha bilgisayarda üretilmiş bir deneme görüntüsüdür; oyuncu adları, kulüpler ve puanlar uydurmadır. Her bölümün başındaki tanıtım görselinin düzeni yapay zekâyla hazırlandı; içindeki ekranlar programın gerçek ekranlarıdır.</sub>
 
 **İçindekiler**
 
@@ -19,6 +19,8 @@ Ana sayfaya dön: [README](README.md)
 ---
 
 ## 1. Başlangıç ekranı ve ortak özellikler
+
+![Programın bölümleri](assets/tanitim/bolumler.jpg)
 
 ![Başlangıç ekranı](assets/screens/ana-sayfa.png)
 
@@ -40,6 +42,8 @@ Ana sayfaya dön: [README](README.md)
 ---
 
 ## 2. Taktik Çizim — video ve fotoğraf üstüne çizim
+
+![Taktik Çizim tanıtım görseli](assets/tanitim/taktik-cizim.jpg)
 
 ![Taktik Çizim](assets/screens/taktik-cizim.png)
 
@@ -168,6 +172,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 
 ## 3. 2D Taktik Tahtası
 
+![2D Taktik Tahtası tanıtım görseli](assets/tanitim/taktik-tahtasi.jpg)
+
 ![2D Taktik Tahtası](assets/screens/taktik-tahtasi.png)
 
 - **Saha:** tam saha, kendi/rakip yarı saha, ceza sahası bölgesi görünümleri.
@@ -187,6 +193,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 ---
 
 ## 4. Antrenman Planlayıcı
+
+![Antrenman Planlayıcı tanıtım görseli](assets/tanitim/antrenman.jpg)
 
 ![Antrenman seans kurgusu](assets/screens/antrenman-seans.png)
 
@@ -231,6 +239,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 
 ## 6. Oyuncu Kütüphanesi
 
+![Oyuncu Kütüphanesi tanıtım görseli](assets/tanitim/oyuncu-kutuphanesi.jpg)
+
 ![Oyuncu Kütüphanesi gözlem defteri](assets/screens/oyuncu-gozlem-defteri.png)
 
 - **Oyuncu kartı:** ad, doğum tarihi, boy/kilo, ayak, uyruk, kulüp, sözleşme; sahada ana mevki
@@ -250,6 +260,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 ---
 
 ## 7. Faydalı Makaleler
+
+![Faydalı Makaleler tanıtım görseli](assets/tanitim/faydali-makaleler.jpg)
 
 ![Makale okuyucu](assets/screens/makale-okuyucu.png)
 
