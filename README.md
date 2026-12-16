@@ -3,12 +3,12 @@
 ![Noka Futbol Çizim](assets/tanitim/banner.jpg)
 
 **Futbol taktiklerini maç görüntüsünün üstüne çiz, 2D tahtada kur, antrenmanı planla, maçı oku.**
-Tamamen Türkçe, ücretsiz olacak bir masaüstü programı. İlk sürüm Windows için; macOS ve
+Tamamen Türkçe, ücretsiz bir masaüstü programı. İlk sürüm Windows için; macOS ve
 Linux sürümleri de hazırlanıyor. Her şey senin
 bilgisayarında çalışır; videoların ve notların hiçbir yere gönderilmez.
 
 > Bu depo programın **tanıtım sayfasıdır**. Program kapalı kaynaklıdır; burada kaynak kod
-> bulunmaz. Kurulum dosyası hazırlanıyor (aşağıda [İndirme](#indirme)).
+> bulunmaz. Programı ücretsiz indirmek için aşağıdaki [İndirme](#indirme) bölümüne bak.
 
 ---
 
@@ -97,10 +97,20 @@ kullanılmamıştır. Makale görüntüsündeki metin: Rössler R ve ark., “A 
 
 ## İndirme
 
-İlk kurulum dosyası (Windows, 64 bit) hazırlanıyor; ardından macOS ve Linux sürümleri gelecek. Programın içinde kullanılan açık kaynak
-kütüphanelerin (ör. FFmpeg, Qt) lisans belgeleri tamamlandıktan sonra burada **ücretsiz**
-yayımlanacak. Haberdar olmak için depoyu yıldızlayabilir ya da "Watch → Releases"
-seçebilirsin.
+**[⬇️ Noka Futbol Çizim 1.32 — Windows kurulumu (ücretsiz)](https://github.com/emirbrk2-byte/Noka-Futbol/releases/latest)**
+
+1. [Sürüm sayfasında](https://github.com/emirbrk2-byte/Noka-Futbol/releases/latest) **Assets**
+   altından `Noka-Futbol-Cizim-1.32-setup.exe` dosyasını indir.
+2. Çalıştır. Windows "Bilinmeyen yayıncı" uyarısı gösterirse **Ek bilgi → Yine de çalıştır**'a
+   tıkla: kurulum dosyası henüz dijital imzalı değil (ücretli bir sertifika gerektiriyor).
+3. Kurulum Türkçe ilerler ve yönetici izni istemez.
+
+- Windows 64 bit gerekir (Windows 11'de denendi). Yaklaşık 1,1 GB boş alan.
+- İndirdiğin dosyayı doğrulamak istersen sürüm sayfasındaki `SHA256SUMS.txt` kodlarını kullan.
+- Aynı sayfadaki lisans arşivi, programdaki açık kaynak kütüphanelerin (FFmpeg, Qt vb.)
+  lisanslarını ve kaynak kodlarını içerir; programı kullanmak için gerekmez.
+- macOS ve Linux sürümleri hazırlanıyor. Yeni sürümlerden haberdar olmak için
+  "Watch → Releases" seçebilirsin.
 
 ## Hakkımda
 
@@ -112,5 +122,5 @@ YouTube: [@EmirNoka2](https://www.youtube.com/@EmirNoka2)
 
 ## Lisans
 
-Noka Futbol Çizim **kapalı kaynaklı** bir programdır; ücretsiz dağıtılacaktır. Bu depodaki
+Noka Futbol Çizim **kapalı kaynaklı** bir programdır; ücretsiz dağıtılır. Bu depodaki
 metin ve görseller tanıtım amaçlıdır. Ayrıntı: [LICENSE](LICENSE).
