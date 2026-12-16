@@ -65,7 +65,7 @@ kavisli pas ve topsuz koşu oku; solda araçlar, sağda ayarlar, altta her arac�
 
 <sub>Görüntüler programın kendisinden alınmıştır. İçlerindeki saha bilgisayarda üretilmiş bir
 deneme görüntüsüdür; oyuncu adları, kulüpler ve puanlar uydurmadır. Gerçek maç görüntüsü
-kullanılmamıştır.</sub>
+kullanılmamıştır. Makale görüntüsündeki metin: Rössler R ve ark., “A Multinational Cluster Randomised Controlled Trial to Assess the Efficacy of ‘11+ Kids’: A Warm-Up Programme to Prevent Injuries in Children’s Football”, <i>Sports Medicine</i> 2018;48(6):1493–1504, doi:<a href="https://doi.org/10.1007/s40279-017-0834-8">10.1007/s40279-017-0834-8</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Türkçe çeviri ve grafikler Noka Futbol tarafından hazırlanmıştır (değişiklik yapılmıştır).</sub>
 
 ---
 

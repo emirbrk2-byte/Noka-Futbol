@@ -265,6 +265,8 @@ varsayılan kısayoldur (takım başına değiştirilebilir). "Sahaya bağlı" a
 
 ![Makale okuyucu](assets/screens/makale-okuyucu.png)
 
+<sub>Bu bölümün görsellerindeki makale metni: Rössler R ve ark., “A Multinational Cluster Randomised Controlled Trial to Assess the Efficacy of ‘11+ Kids’: A Warm-Up Programme to Prevent Injuries in Children’s Football”, <i>Sports Medicine</i> 2018;48(6):1493–1504, doi:<a href="https://doi.org/10.1007/s40279-017-0834-8">10.1007/s40279-017-0834-8</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Türkçe çeviri ve grafikler Noka Futbol tarafından hazırlanmıştır (değişiklik yapılmıştır).</sub>
+
 - **Hazır makaleler:** açık lisanslı (CC BY) bilimsel makalelerin kaynaklı Türkçe çevirileri;
   her biri "Uzman" ve "Sade" anlatımla. Şu an yedi makale:
   - 11+ Kids: Çocuk futbolunda sakatlıkları önleyen ısınma programı (2018)
